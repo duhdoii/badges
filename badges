@@ -1,0 +1,157 @@
+{
+  "badges": [
+    {
+      "label": "Áudio em português",
+      "match": "Dublado PT",
+      "group": "lang-pt",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/pt/audio-pt.png"
+    },
+    {
+      "label": "Legendas em português",
+      "match": "Legendado PT",
+      "group": "lang-pt",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/pt/legendas-pt.png"
+    },
+    {
+      "label": "Audio · English",
+      "match": "Dublado EN",
+      "group": "lang-en",
+      "color": "#E1FFEF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/audio-en.png"
+    },
+    {
+      "label": "Subtitles · English",
+      "match": "Legendado EN",
+      "group": "lang-en",
+      "color": "#EAF8FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/languages/subs-en.png"
+    },
+    {
+      "label": "4K Ultra HD",
+      "match": "^(2160p|4k)$",
+      "fields": ["resolution"],
+      "group": "res",
+      "color": "#FFE8AB",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/uhd.png?v=5"
+    },
+    {
+      "label": "1080p",
+      "match": "^1080p$",
+      "fields": ["resolution"],
+      "group": "res",
+      "color": "#F4F7FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/full-hd-sony.svg"
+    },
+    {
+      "label": "720p",
+      "match": "^720p$",
+      "fields": ["resolution"],
+      "group": "res",
+      "color": "#F4F7FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/720.svg?v=5"
+    },
+    {
+      "label": "REMUX",
+      "match": "remux",
+      "fields": ["quality"],
+      "group": "src",
+      "color": "#FFE4C9",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/remux.svg?v=5"
+    },
+    {
+      "label": "Blu-ray Disc",
+      "match": "^blu-?ray$",
+      "fields": ["quality"],
+      "group": "src",
+      "color": "#FFE4C9",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/bluray.png?v=5"
+    },
+    {
+      "label": "WEB-DL",
+      "match": "^web-?dl$",
+      "fields": ["quality"],
+      "group": "src",
+      "color": "#FFE4C9",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/web-dl.svg?v=5"
+    },
+    {
+      "label": "WEBRIP",
+      "match": "^web-?rip$",
+      "fields": ["quality"],
+      "group": "src",
+      "color": "#FFE4C9",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/selos/webrip.svg?v=5"
+    },
+    {
+      "label": "Dolby Vision",
+      "match": "\\b(DV|DoVi|Dolby[ ._-]*Vision)\\b",
+      "fields": ["visualTags"],
+      "group": "hdr",
+      "color": "#FFE8AB",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/vision.png?v=5"
+    },
+    {
+      "label": "HDR10+",
+      "match": "\\bHDR10\\+|\\bHDR10[ ._-]*PLUS\\b|\\bHDR10P\\b",
+      "fields": ["visualTags"],
+      "group": "hdr",
+      "color": "#FFE8AB",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/hdr10plus-white.png?v=4"
+    },
+    {
+      "label": "HDR10",
+      "match": "\\bHDR[ ._-]?10\\b(?!\\+|[ ._-]*PLUS|P\\b)",
+      "fields": ["visualTags"],
+      "group": "hdr",
+      "color": "#FFE8AB",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/hdr10.svg?v=5"
+    },
+    {
+      "label": "HEVC",
+      "match": "^(HEVC|H\\.?265|x265)$",
+      "fields": ["encode"],
+      "group": "enc",
+      "color": "#E9F2FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/hevc.svg?v=5"
+    },
+    {
+      "label": "AV1",
+      "match": "^AV1$",
+      "fields": ["encode"],
+      "group": "enc",
+      "color": "#E9F2FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/av1.png?v=4"
+    },
+    {
+      "label": "H.264",
+      "match": "^(AVC|H\\.?264|x264)$",
+      "fields": ["encode"],
+      "group": "enc",
+      "color": "#E9F2FF",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/marcas/avc.svg?v=5"
+    },
+    {
+      "label": "Torrentio",
+      "match": "^Torrentio$",
+      "fields": ["addon"],
+      "group": "addon",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/torrentio.png"
+    },
+    {
+      "label": "Comet",
+      "match": "^Comet$",
+      "fields": ["addon"],
+      "group": "addon",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/comet.png"
+    },
+    {
+      "label": "MediaFusion",
+      "match": "^MediaFusion$",
+      "fields": ["addon"],
+      "group": "addon",
+      "image": "https://raw.githubusercontent.com/Prokyro/aiostreams-selos/main/addons/mediafusion.png"
+    }
+  ]
+}
